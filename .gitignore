@@ -1,0 +1,84 @@
+# Visual Studio / .NET
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# JetBrains Rider
+.idea/
+*.iml
+.idea_modules/
+*.DotSettings.user
+
+# Build outputs
+**/bin/
+**/obj/
+[Bb]in/
+[Oo]bj/
+
+# Publish / deployment
+publish/
+out/
+*.Publish.xml
+*.azurePubxml
+
+# NuGet & package managers
+*.nupkg
+packages/
+.paket/
+paket-files/
+
+# Test results / coverage
+TestResults/
+*.trx
+*.coverage
+coverage/
+coverage*.xml
+
+# Logs
+*.log
+
+# Runtime files / generated
+*.dll
+*.exe
+*.pdb
+*.cache
+*.ilk
+
+# User secrets / local settings
+local.settings.json
+appsettings.*.Local.json
+appsettings.Development.json
+
+# Rider / ReSharper caches
+_ReSharper*/
+*.DotSettings
+
+# VS Code
+.vscode/
+
+# Databases
+*.mdf
+*.ldf
+*.sqlite
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Optional: uncomment if using Unity, Xamarin, Azure Functions, etc.
+# # Unity
+# [Ll]ibrary/
+# [Tt]emp/
+# [Oo]bj/
+# [Bb]uild/
+# *.apk
+# *.unitypackage
+#
+# # Xamarin / Mono
+# *.userprefs
+#
+# # Azure Functions
+# local.settings.json
